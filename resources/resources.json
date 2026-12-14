@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "resources": [
     {
       "id": "no-video",
@@ -2849,7 +2849,7 @@
       "featured_order": 1,
       "github": {
         "full_name": "mtvpls/MoonTVPlus",
-        "stars": 3927,
+        "stars": 3992,
         "pushed_at": "2026-12-02T12:23:02Z"
       }
     },
@@ -2899,7 +2899,7 @@
       "featured_order": 2,
       "github": {
         "full_name": "Hiram-Wong/zyfun",
-        "stars": 9232,
+        "stars": 9237,
         "pushed_at": "2026-06-25T14:11:54Z"
       }
     },
@@ -2949,7 +2949,7 @@
       "featured_order": 3,
       "github": {
         "full_name": "Guovin/iptv-api",
-        "stars": 26473,
+        "stars": 26630,
         "pushed_at": "2026-10-14T01:21:43Z"
       }
     },
@@ -2999,8 +2999,8 @@
       "featured_order": 4,
       "github": {
         "full_name": "iptv-org/iptv",
-        "stars": 146001,
-        "pushed_at": "2026-12-07T06:04:17Z"
+        "stars": 146746,
+        "pushed_at": "2026-12-14T00:13:57Z"
       }
     },
     {
@@ -3049,7 +3049,7 @@
       "featured_order": 5,
       "github": {
         "full_name": "fish2018/pansou",
-        "stars": 15503,
+        "stars": 15595,
         "pushed_at": "2026-10-12T06:00:52Z"
       }
     },
@@ -3099,8 +3099,8 @@
       "featured_order": 6,
       "github": {
         "full_name": "jiangrui1994/CloudSaver",
-        "stars": 9507,
-        "pushed_at": "2026-11-21T15:23:55Z"
+        "stars": 9519,
+        "pushed_at": "2026-12-14T13:04:21Z"
       }
     },
     {
@@ -3149,7 +3149,7 @@
       "featured_order": 7,
       "github": {
         "full_name": "Cp0204/quark-auto-save",
-        "stars": 3152,
+        "stars": 3158,
         "pushed_at": "2026-07-09T11:44:49Z"
       }
     },
@@ -3199,8 +3199,8 @@
       "featured_order": 8,
       "github": {
         "full_name": "open-ani/animeko",
-        "stars": 22396,
-        "pushed_at": "2026-11-29T03:03:04Z"
+        "stars": 22576,
+        "pushed_at": "2026-12-13T07:45:26Z"
       }
     },
     {
@@ -3250,8 +3250,8 @@
       "featured_order": 9,
       "github": {
         "full_name": "Predidit/Kazumi",
-        "stars": 45407,
-        "pushed_at": "2026-12-07T04:25:34Z"
+        "stars": 46109,
+        "pushed_at": "2026-12-13T11:28:13Z"
       }
     },
     {
@@ -3301,7 +3301,7 @@
       "featured_order": 10,
       "github": {
         "full_name": "MoonTechLab/Selene",
-        "stars": 2673,
+        "stars": 2687,
         "pushed_at": "2026-05-25T10:26:26Z"
       }
     },

@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-21",
   "resources": [
     {
       "id": "no-video",
@@ -2849,7 +2849,7 @@
       "featured_order": 1,
       "github": {
         "full_name": "mtvpls/MoonTVPlus",
-        "stars": 3992,
+        "stars": 4036,
         "pushed_at": "2026-12-02T12:23:02Z"
       }
     },
@@ -2899,7 +2899,7 @@
       "featured_order": 2,
       "github": {
         "full_name": "Hiram-Wong/zyfun",
-        "stars": 9237,
+        "stars": 9248,
         "pushed_at": "2026-06-25T14:11:54Z"
       }
     },
@@ -2949,7 +2949,7 @@
       "featured_order": 3,
       "github": {
         "full_name": "Guovin/iptv-api",
-        "stars": 26630,
+        "stars": 26698,
         "pushed_at": "2026-10-14T01:21:43Z"
       }
     },
@@ -2999,8 +2999,8 @@
       "featured_order": 4,
       "github": {
         "full_name": "iptv-org/iptv",
-        "stars": 146746,
-        "pushed_at": "2026-12-14T00:13:57Z"
+        "stars": 147287,
+        "pushed_at": "2026-12-21T01:18:53Z"
       }
     },
     {
@@ -3049,7 +3049,7 @@
       "featured_order": 5,
       "github": {
         "full_name": "fish2018/pansou",
-        "stars": 15595,
+        "stars": 15660,
         "pushed_at": "2026-10-12T06:00:52Z"
       }
     },
@@ -3099,7 +3099,7 @@
       "featured_order": 6,
       "github": {
         "full_name": "jiangrui1994/CloudSaver",
-        "stars": 9519,
+        "stars": 9534,
         "pushed_at": "2026-12-14T13:04:21Z"
       }
     },
@@ -3199,7 +3199,7 @@
       "featured_order": 8,
       "github": {
         "full_name": "open-ani/animeko",
-        "stars": 22576,
+        "stars": 22716,
         "pushed_at": "2026-12-13T07:45:26Z"
       }
     },
@@ -3250,8 +3250,8 @@
       "featured_order": 9,
       "github": {
         "full_name": "Predidit/Kazumi",
-        "stars": 46109,
-        "pushed_at": "2026-12-13T11:28:13Z"
+        "stars": 46625,
+        "pushed_at": "2026-12-21T06:02:14Z"
       }
     },
     {
